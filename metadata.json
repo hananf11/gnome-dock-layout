@@ -1,0 +1,16 @@
+{
+  "uuid": "dock-layout@hananf11.github.io",
+  "name": "Dock Layout",
+  "description": "Automatically consolidates windows onto your laptop screen when a dock or external monitor is disconnected, and restores them to their monitor and workspace when it is reconnected.",
+  "shell-version": [
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "version": 1,
+  "url": "https://github.com/hananf11/gnome-dock-layout",
+  "settings-schema": null
+}
