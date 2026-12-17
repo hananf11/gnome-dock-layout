@@ -27,7 +27,7 @@ function _monitorSigs() {
     const sigs = [];
     const monitors = Main.layoutManager.monitors;
     for (let i = 0; i < monitors.length; i++) {
-        const g = Main.layoutManager.get_monitor_geometry(i);
+        const g = global.display.get_monitor_geometry(i);
         sigs.push(`${g.x},${g.y},${g.width},${g.height}`);
     }
     return sigs;

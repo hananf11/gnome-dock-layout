@@ -71,7 +71,6 @@ const imports = {
             layoutManager: {
                 get monitors() { return monitors; },
                 primaryIndex: 0,
-                get_monitor_geometry(i) { return monitors[i]; },
             },
         },
     },
@@ -80,6 +79,7 @@ const imports = {
 const sandboxGlobal = {
     display: {
         get_tab_list() { return windows; },
+        get_monitor_geometry(i) { return monitors[i]; },
         connect(_sig, cb) { monitorsChangedHandler = cb; return 7; },
         disconnect() {},
     },
